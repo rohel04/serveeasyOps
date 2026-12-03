@@ -1,0 +1,34 @@
+*.iml
+.gradle
+.kotlin
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Secrets and machine-specific config. Copy the *.example files and fill them in.
+local.properties
+keystore.properties
+!local.properties.example
+google-services.json
+*.jks
+*.keystore
+
+# Flutter module
+/catalogue/build
+/catalogue/.dart_tool
+/catalogue/.android
+/catalogue/.ios
+
+# Build outputs: attach APKs to a GitHub release instead
+*.apk
+*.aab
+/release/

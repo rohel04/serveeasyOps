@@ -1,0 +1,14 @@
+## Copy this file to `local.properties` (git-ignored) and fill in your own values.
+## Android Studio creates `local.properties` with sdk.dir automatically.
+
+# Path to your Android SDK (Android Studio sets this for you)
+sdk.dir=C\:\\Users\\YOUR_NAME\\AppData\\Local\\Android\\Sdk
+
+# Google Maps SDK key (https://console.cloud.google.com, enable "Maps SDK for Android")
+MAPS_API_KEY=your_maps_api_key
+
+# Signed release bundle (optional). Can also be set as environment variables.
+RELEASE_STORE_FILE=C\:\\path\\to\\release.jks
+RELEASE_STORE_PASSWORD=your_store_password
+RELEASE_KEY_ALIAS=your_key_alias
+RELEASE_KEY_PASSWORD=your_key_password
